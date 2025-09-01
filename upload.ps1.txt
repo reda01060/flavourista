@@ -1,0 +1,7 @@
+Set-Location "C:\Users\mohamed.reda\Downloads\project\project\flavourista"
+
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/reda01060/flavourista.git
